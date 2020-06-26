@@ -1,1 +1,3 @@
-Welcome to the help.pil.dk wiki!
+Velkommen til vores wiki.
+
+Vælg en side ude til højre eller søg oppe i venstre hjørne.
