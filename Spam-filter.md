@@ -14,7 +14,5 @@ Klik derefter på '**Filters**' og '**Spam (Move to "Spam")**'.
 
 Antallet af * (stjerner) beskriver hvor '**hård**' eller '**blød**' spam-filteret skal være. Så hvis man eksempelvis oplever at mange af en emails falder i spam-mappen, så kan man justere på spam-filteret, ved at fjerne en stjerne og se om det bliver bedre. Hvis det ikke bliver bedre, så fjerne en stjerne mere... osv. Når man har valgt antal stjerne, klikker man på "Done" for at gemme ændringen.
 
-spam-filter.png
-
 Det skal lige bemærkes at under '**Filters**' er der mulighed for selv at lave regler, som køre igennem dette filter.
 
