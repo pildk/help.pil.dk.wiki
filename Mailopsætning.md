@@ -2,7 +2,6 @@
 
 * Web:
   * [Opsætning af Gmail](#opsætning-af-gmail)
-  * [Opsætning af Outlook.com](#opsætning-af-outlookcom)
 
 * Mobil:
   * [Opsætning af iOS](#opsætning-af-ios)
@@ -58,28 +57,6 @@ _placeholder for image_
 Indsæt ASMTP oplysninger, hvis dette produkt er tilkøbt.  
 _placeholder for image_
 
-
-***
-
-## Opsætning af Outlook.com
-Vælg 'Forbundne konti'  
-_placeholder for image_
-
-Vælg 'Andre mailkonti'  
-_placeholder for image_
-
-Indtast navn, email og password  
-_placeholder for image_
-
-Vælg 'IMAP/SMTP'  
-_placeholder for image_
-
-Udfyld nedenstående. Hvis ASMTP er tilkøbt kan vores server bruges til udgående, vælg ellers at bruge outlook.com's servere.  
-_placeholder for image_  
-_placeholder for image_
-
-Tillykke!  
-_placeholder for image_   
 
 ***
 
